@@ -1,20 +1,20 @@
 {
-  "name": "tendo",
-  "package": "tendo",
-  "version": "1.0.0",
-  "title": "مكتبة tendo — مكتبة tendo للغة APL للغة APL",
-  "description": "مكتبة tendo للغة APL. كلمات عربية للغة APL تلف حزمة tendo.",
-  "entry": "tendo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tendo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tendo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tendo"
+ "name": "tendo",
+ "package": "tendo",
+ "version": "1.0.0",
+ "title": "مكتبة tendo للغة APL",
+ "description": "مكتبة tendo للغة APL. كلمات عربية للغة APL تلف حزمة tendo.",
+ "entry": "tendo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tendo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tendo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tendo"
 }
